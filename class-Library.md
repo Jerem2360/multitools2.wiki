@@ -1,0 +1,2 @@
+
+`class Library(metaclass=MultiMeta)`
