@@ -3,11 +3,7 @@
 
 Submodules:
 
-* 'system':
+* [`multitools.system`](https://github.com/Jerem2360/multitools2/wiki/system.py)
 
-   * class '[Library](https://github.com/Jerem2360/multitools2/wiki/class-Library)'
-   * function 'external()'
-   * namespace 'SecretCtypes'
-   * function 'is_an_admin()'
-   * function 'runas_admin()'
+   Offers various different system call-related functions and classes.
       
