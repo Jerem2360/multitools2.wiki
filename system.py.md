@@ -32,3 +32,46 @@ submodule `multitools.system`:
    > `printf(b"Hello")`
    > 
    > `msvcrt.free()`
+
+* `def external(library: str, function: str, flags=0) -> CFuncPtr`
+   
+   Load a function from an external library. This function is a shortcut for the 'Library' class.
+   
+   example:
+
+   > `from multitools import system`
+   >
+   > `printf = system.external("msvcrt.dll", "printf")`
+   > 
+   > `printf(b"Hello World!")`
+
+* namespace `SecretCtypes`
+   
+   Namespace containing some unreachable types of the ctypes module.
+   
+   * `class CData`
+
+      The base class for all ctypes types.
+
+   * `class PyCFuncPtrType(type)`
+
+      meta type for C function pointers
+
+   * `class CFuncPtr(CData, metaclass=PyCFuncPtrType)`
+
+      Function pointer. This class is used to call functions from external libraries.
+
+* `def is_an_admin() -> bool`
+   
+   Return whether the current process is running as administrator.
+
+* `def runas_admin(file: str, *args: str, flags: int = 0) -> int`
+   
+   Execute the provided file as administrator, given the provided arguments.
+   Launches the windows UAC (User Account Control) to ask user for the permissions.
+
+   Returns the return value of the corresponding system call 'kernel32.ShellExecuteW()'. 
+   
+   Tip: if return value is greater than 32, this function has succeeded.
+
+   _For more info, see ShellExecuteW() from the Windows API._
