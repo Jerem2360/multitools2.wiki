@@ -74,4 +74,4 @@ submodule `multitools.system`:
    
    Tip: if return value is greater than 32, this function has succeeded.
 
-   _For more info, see ShellExecuteW() from the Windows API._
+   _For more info, see [`ShellExecuteW()`](https://docs.microsoft.com/en-us/windows/win32/api/shellapi/nf-shellapi-shellexecutew) from the Windows API._
